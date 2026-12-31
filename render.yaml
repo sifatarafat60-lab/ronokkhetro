@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ronokkhetro
+    runtime: node
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    numInstances: 1
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
